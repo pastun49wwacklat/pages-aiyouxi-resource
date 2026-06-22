@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱游戏 - 站点介绍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background-color: #fafafa;
+            color: #1a1a2e;
+            line-height: 1.7;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+            flex: 1;
+        }
+
+        .hero {
+            margin-bottom: 3.2rem;
+            border-bottom: 1px solid #eaeef2;
+            padding-bottom: 2rem;
+        }
+
+        .hero .small-label {
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #8b9bb5;
+            margin-bottom: 0.6rem;
+        }
+
+        .hero h1 {
+            font-size: 2.6rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            color: #111;
+        }
+
+        .hero .lead {
+            font-size: 1.15rem;
+            color: #3d4a5c;
+            max-width: 600px;
+        }
+
+        .section-title {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin: 2.8rem 0 1.2rem 0;
+            color: #1f2a3a;
+            letter-spacing: -0.01em;
+        }
+
+        .section-sub {
+            color: #3f4b5e;
+            margin-bottom: 1.8rem;
+            font-size: 1rem;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 2.4rem 0;
+        }
+
+        .feature-list li {
+            padding: 0.9rem 0 0.9rem 1.8rem;
+            position: relative;
+            border-bottom: 1px solid #f0f3f7;
+            color: #1f2a3a;
+        }
+
+        .feature-list li::before {
+            content: "—";
+            position: absolute;
+            left: 0;
+            color: #8ba0b8;
+            font-weight: 300;
+        }
+
+        .scenario-box {
+            background: #ffffff;
+            border: 1px solid #e9edf2;
+            border-radius: 12px;
+            padding: 1.8rem 2rem 2rem 2rem;
+            margin: 2.2rem 0 2.8rem 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+
+        .scenario-box p {
+            margin-bottom: 0.9rem;
+        }
+
+        .scenario-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .note-text {
+            background: #f4f7fb;
+            padding: 1.2rem 1.6rem;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            color: #2e3b4c;
+            margin: 2rem 0 2.6rem 0;
+            border-left: 3px solid #cbd6e4;
+        }
+
+        .closing {
+            margin-top: 2.6rem;
+            padding-top: 1.8rem;
+            border-top: 1px solid #e2e7ed;
+            font-size: 1rem;
+            color: #3d4b5e;
+        }
+
+        .closing a {
+            color: #1f2a3a;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            text-decoration-color: #bcc9da;
+            transition: text-decoration-color 0.2s;
+        }
+
+        .closing a:hover {
+            text-decoration-color: #1f2a3a;
+        }
+
+        .faq-mini {
+            margin: 2.2rem 0;
+        }
+
+        .faq-mini details {
+            margin-bottom: 0.8rem;
+            border: 1px solid #eaeef4;
+            border-radius: 10px;
+            padding: 0.8rem 1.2rem;
+            background: white;
+        }
+
+        .faq-mini summary {
+            font-weight: 500;
+            cursor: pointer;
+            color: #1f2a3a;
+            padding: 0.2rem 0;
+        }
+
+        .faq-mini details[open] summary {
+            margin-bottom: 0.6rem;
+        }
+
+        .faq-mini details p {
+            color: #3f4b5e;
+            font-size: 0.95rem;
+            padding-left: 0.2rem;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #8d9dad;
+            padding: 2rem 1.5rem 2.5rem;
+            border-top: 1px solid #e8edf2;
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 500px) {
+            .container {
+                padding: 2rem 1.2rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .scenario-box {
+                padding: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <div class="small-label">站点背景</div>
+            <h1>关于爱游戏</h1>
+            <p class="lead">一个以信息整理与内容介绍为方向的站点，围绕游戏文化、作品背景与相关素材展开叙述。</p>
+        </div>
+
+        <p style="margin-bottom:1.2rem; color:#2c3a4e;">
+            「<a href="https://pages-aiyouxi.com" style="color:#1f2a3a; text-decoration:underline; text-underline-offset:3px; text-decoration-color:#b0c1d4;">爱游戏</a>」并非商业服务平台，而是一个以知识梳理与内容聚合为初衷的个人项目。它的内容方向集中在游戏作品的背景考据、设计思路的浅析，以及相关文化现象的索引整理。站点保持克制的更新节奏，不追逐热点，也不提供下载或充值入口。
+        </p>
+
+        <p style="color:#2c3a4e; margin-bottom:0.8rem;">
+            如果你曾经对某款游戏的设定、叙事脉络或幕后开发故事产生过兴趣，那么这里的资料选编或许能提供一些安静的参考。每一篇内容都经过筛选与重组，力求呈现清晰的信息层次。
+        </p>
+
+        <h2 class="section-title">站点内容的特点</h2>
+        <p class="section-sub">以下特征可以帮助你更快了解这个站点的调性：</p>
+        <ul class="feature-list">
+            <li>以游戏作品为单位，梳理时间线、版本差异与关键设定</li>
+            <li>关注游戏背后的文化背景、开发逸闻与设计思路</li>
+            <li>每篇文章附有参考来源或延伸阅读指引，不做主观臆断</li>
+            <li>页面结构简洁，无弹窗、无广告、无强制注册</li>
+            <li>内容以中文撰写，兼顾可读性与信息密度</li>
+        </ul>
+
+        <div class="scenario-box">
+            <p style="font-weight:500; margin-bottom:0.6rem;">适合这样的阅读场景</p>
+            <p>在寻找某款经典作品的背景资料时，或者想了解不同版本之间的内容差异，<a href="https://pages-aiyouxi.com" style="color:#1f2a3a; text-decoration:underline; text-underline-offset:3px; text-decoration-color:#b0c1d4;">爱游戏</a> 的专题页面可能正好能派上用场。站内不设评分或排行榜，所有内容都以客观叙述为基础，避免夸张表达。</p>
+        </div>
+
+        <div class="note-text">
+            <strong>一个值得留意的细节：</strong> 由于站点内容全部由个人维护，更新周期不定，部分早期文章可能在表述上略有调整。如果你发现某个描述存疑，欢迎通过站内提供的联系渠道反馈，作者会在核实后修订。
+        </div>
+
+        <div class="faq-mini">
+            <details>
+                <summary>这个站点适合哪些人？</summary>
+                <p>适合对游戏背景、开发故事、版本考据感兴趣的中文读者。不需要有专业背景，只要保持对内容的开放态度即可。</p>
+            </details>
+            <details>
+                <summary>内容是否保持更新？</summary>
+                <p>是的，但并非固定频率。每次更新都基于可查证的资料，不做标题党或时效性追逐。你可以在首页看到最近更新的摘要。</p>
+            </details>
+            <details>
+                <summary>如何引用站内的文章？</summary>
+                <p>每篇文章都标注了整理时间与参考源，引用时建议注明原文链接。站内不设置转载限制，但希望保留出处。</p>
+            </details>
+        </div>
+
+        <div class="closing">
+            <p>如果你对这个站点感到好奇，不妨从它的主要页面开始浏览：<a href="https://pages-aiyouxi.com">爱游戏</a>。里面没有复杂的导航，只有按主题分类的文章列表。慢慢翻看，也许能遇到一些被时间覆盖的有趣片段。</p>
+            <p style="margin-top:1.2rem; font-size:0.95rem; color:#5a6c80;">希望这里的内容能在某个安静的傍晚，为你带来一点意料之外的收获。</p>
+        </div>
+    </div>
+
+    <footer>
+        <span>爱游戏 · 一个安静的角落</span>
+    </footer>
+</body>
+</html>
