@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>世界杯 · 导航介绍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #f2f4f7;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color: #1e293b;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+        .page {
+            max-width: 1120px;
+            margin: 0 auto;
+        }
+
+        /* 顶部导航 */
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 0.8rem 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            border: 1px solid #e2e8f0;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        .nav-logo {
+            font-weight: 600;
+            font-size: 1.3rem;
+            letter-spacing: -0.02em;
+            color: #0f172a;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #334155;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 0.3rem 0;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.15s;
+        }
+        .nav-links a:hover {
+            border-bottom-color: #2563eb;
+            color: #1e293b;
+        }
+
+        /* hero */
+        .hero {
+            text-align: center;
+            padding: 3rem 1rem 2.5rem;
+            background: #ffffff;
+            border-radius: 28px;
+            border: 1px solid #e9edf2;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.02);
+            margin-bottom: 2.8rem;
+        }
+        .hero h1 {
+            font-size: 2.4rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #0f172a;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            max-width: 700px;
+            margin: 0.6rem auto;
+            color: #475569;
+            font-size: 1.1rem;
+        }
+        .hero .muted {
+            color: #64748b;
+            font-size: 0.95rem;
+            margin-top: 1.2rem;
+        }
+
+        /* 三个场景卡片 */
+        .scenes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.8rem;
+            margin-bottom: 3rem;
+        }
+        .scene-card {
+            background: #ffffff;
+            border-radius: 22px;
+            padding: 1.8rem 1.6rem 2rem;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+            transition: transform 0.1s ease;
+        }
+        .scene-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+        }
+        .scene-icon {
+            font-size: 2rem;
+            margin-bottom: 0.6rem;
+            display: inline-block;
+        }
+        .scene-card h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 0.65rem;
+            color: #0f172a;
+        }
+        .scene-card p {
+            color: #475569;
+            font-size: 0.95rem;
+        }
+
+        /* 常见说明 */
+        .faq-block {
+            background: #ffffff;
+            border-radius: 24px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.02);
+            padding: 2rem 2.2rem 2.5rem;
+            margin-bottom: 3rem;
+        }
+        .faq-block h2 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 1.4rem;
+            color: #0f172a;
+            letter-spacing: -0.01em;
+        }
+        .faq-item {
+            margin-bottom: 1.3rem;
+            border-bottom: 1px solid #f1f5f9;
+            padding-bottom: 1rem;
+        }
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        .faq-q {
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 0.3rem;
+            font-size: 1rem;
+        }
+        .faq-a {
+            color: #475569;
+            font-size: 0.95rem;
+        }
+
+        /* 底部 */
+        .footer-note {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 0.9rem;
+            padding: 1.8rem 0 0.2rem;
+            border-top: 1px solid #dee4ec;
+            margin-top: 1rem;
+        }
+        .footer-note a {
+            color: #334155;
+            text-decoration: none;
+            border-bottom: 1px dashed #94a3b8;
+        }
+        .footer-note a:hover {
+            border-bottom-color: #1e293b;
+        }
+
+        @media (max-width: 640px) {
+            body { padding: 1.2rem 0.8rem; }
+            .nav { flex-direction: column; gap: 0.8rem; padding: 1rem 1.2rem; }
+            .nav-links { gap: 1.4rem; }
+            .hero h1 { font-size: 1.9rem; }
+            .faq-block { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- 导航 -->
+    <nav class="nav">
+        <span class="nav-logo">⚽ 赛事指南</span>
+        <ul class="nav-links">
+            <li><a href="#intro">主题</a></li>
+            <li><a href="#scenes">场景</a></li>
+            <li><a href="#faq">说明</a></li>
+        </ul>
+    </nav>
+
+    <!-- hero 核心介绍 -->
+    <div class="hero" id="intro">
+        <h1>从赛事到共鸣</h1>
+        <p>足球运动中最具号召力的符号——<strong>世界杯</strong>，不止是一场锦标争夺。它承载着不同文化的碰撞、战术潮流的演变，也记录着无数球员与球迷的共同记忆。本页围绕世界杯主题，梳理几组常见的关注视角，为浏览者提供一份轻量导航。</p>
+        <p class="muted">围绕核心关键词展开，信息简洁 • 侧重知识性梳理</p>
+    </div>
+
+    <!-- 三个场景模块 -->
+    <div class="scenes" id="scenes">
+        <div class="scene-card">
+            <div class="scene-icon">📘</div>
+            <h3>历史演变</h3>
+            <p>从初创时期的13支参赛队，到如今全球32强（2026年扩军至48支），世界杯的结构、赛制与影响力不断重塑。早期欧洲与南美的对抗，逐步演变为各大洲竞逐的格局。</p>
+        </div>
+        <div class="scene-card">
+            <div class="scene-icon">🧠</div>
+            <h3>战术笔记</h3>
+            <p>每届大赛都会催生新的战术思潮：从WM阵型到全攻全守，从传控到高位压迫。世界杯是战术实验的顶级舞台，教练的部署常常改写足球理念。</p>
+        </div>
+        <div class="scene-card">
+            <div class="scene-icon">🌍</div>
+            <h3>文化符号</h3>
+            <p>吉祥物、主题曲、主办国建筑、球迷的街头庆祝——世界杯早已超越体育范畴，成为全球共同的文化仪式。每四年一次，它短暂地让世界聚焦于同一件事。</p>
+        </div>
+    </div>
+
+    <!-- 常见说明 (FAQ 摘要) -->
+    <div class="faq-block" id="faq">
+        <h2>常见说明</h2>
+        <div class="faq-item">
+            <div class="faq-q">▪ 世界杯的举办周期是固定的吗？</div>
+            <div class="faq-a">是的，自1930年首届以来，除1942年和1946年因战争中断，通常每四年举办一次。下一届将于2026年在美国、加拿大、墨西哥联合举行。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">▪ 参赛球队数量如何变化？</div>
+            <div class="faq-a">1998年扩至32队，2026年将首次迎来48支队伍，赛制调整为16个小组每组三队，淘汰赛阶段相应扩充。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">▪ 在哪里可以了解更详细的世界杯信息？</div>
+            <div class="faq-a">你可以通过一个综合信息站点持续关注：<a href="https://chinese-main-fifa2026.com">世界杯</a>。该页面聚合了赛事架构、资格赛动态与历史资料，适合作为入门参考。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">▪ 本页内容是否有官方背景？</div>
+            <div class="faq-a">本页为独立的主题介绍，整理自公开资料与足球常识，不代表国际足联或任何官方机构立场。内容力求客观，仅用于信息分享。</div>
+        </div>
+    </div>
+
+    <!-- 底部 -->
+    <div class="footer-note">
+        基于公开信息整理 · 聚焦 <a href="https://chinese-main-fifa2026.com">世界杯</a> 主题
+    </div>
+
+</div>
+</body>
+</html>
